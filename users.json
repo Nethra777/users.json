@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Deepthi",
+      "city": "Jalandhar"
+    },
+    {
+      "id": 2,
+      "name": "Rahul",
+      "city": "Delhi"
+    }
+  ]
+}
